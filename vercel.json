@@ -231,7 +231,7 @@
     },
     {
       "source": "/battery-jump-start-lahore",
-      "destination": "/roadside-assistance-lahore",
+      "destination": "/",
       "permanent": true
     },
     {
