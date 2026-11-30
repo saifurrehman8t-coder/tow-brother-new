@@ -16,22 +16,42 @@
       "permanent": true
     },
     {
-      "source": "/car-towing-lahore/",
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/car-towing-lahore",
       "destination": "/car-towing-lahore.html",
       "permanent": true
     },
     {
-      "source": "/car-recovery-lahore/",
+      "source": "/car-recovery-lahore",
       "destination": "/car-recovery-lahore.html",
       "permanent": true
     },
     {
-      "source": "/tow-truck-lahore/",
+      "source": "/tow-truck-lahore",
       "destination": "/tow-truck-lahore.html",
       "permanent": true
     },
     {
-      "source": "/lahore-areas/",
+      "source": "/lahore-areas",
+      "destination": "/lahore-areas.html",
+      "permanent": true
+    },
+    {
+      "source": "/24-hour-car-recovery-lahore",
+      "destination": "/car-recovery-lahore.html",
+      "permanent": true
+    },
+    {
+      "source": "/flatbed-towing-lahore",
+      "destination": "/car-towing-lahore.html",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-allama-iqbal-town-lahore",
       "destination": "/lahore-areas.html",
       "permanent": true
     }

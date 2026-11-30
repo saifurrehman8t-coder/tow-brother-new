@@ -11,7 +11,7 @@
   <meta name="description" content="Need 24/7 Car Recovery in Lahore or Emergency Towing Service near you? Tow Brothers dispatches Hydraulic Flatbed &amp; Wheel-Lift Car Lifters in 15-25 mins across Thokar, DHA, Ring Road &amp; Hanjarwal. Call 0308-9176474." />
 
   <!-- ✅ SEO: Canonical — Fixed (non-www, no trailing slash) -->
-  <link rel="canonical" href="https://towbrother.com/index.html" />
+  <link rel="canonical" href="https://towbrother.com/" />
 
   <!-- ✅ SEO: Robots -->
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
@@ -234,13 +234,13 @@
   <header class="bg-slate-900 text-white sticky top-0 z-40 shadow-lg border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-4 py-3.5 flex justify-between items-center">
       <div>
-        <a href="index.html" class="text-2xl font-extrabold tracking-tight text-amber-400">
+        <a href="/" class="text-2xl font-extrabold tracking-tight text-amber-400">
           TOW<span class="text-white">BROTHERS</span>
         </a>
         <p class="text-[11px] text-slate-400">Lahore's #1 Fast Car Recovery &amp; Towing</p>
       </div>
       <nav class="hidden lg:flex items-center gap-6 text-sm font-medium">
-        <a href="index.html" class="text-amber-400 font-bold border-b-2 border-amber-400 pb-1">Home</a>
+        <a href="/" class="text-amber-400 font-bold border-b-2 border-amber-400 pb-1">Home</a>
         <a href="./car-towing-lahore.html" class="hover:text-amber-400 transition">Flatbed Towing</a>
         <a href="./car-recovery-lahore.html" class="hover:text-amber-400 transition">Accident Recovery</a>
         <a href="./tow-truck-lahore.html" class="hover:text-amber-400 transition">Tow Truck Near Me</a>
@@ -261,7 +261,7 @@
     </div>
     <!-- Mobile Page Links Bar -->
     <div class="lg:hidden bg-slate-950 px-4 py-2 flex gap-4 overflow-x-auto text-xs whitespace-nowrap border-t border-slate-800">
-      <a href="index.html" class="text-amber-400 font-bold border-b-2 border-amber-400 pb-1">Home</a>
+      <a href="/" class="text-amber-400 font-bold border-b-2 border-amber-400 pb-1">Home</a>
       <a href="./car-towing-lahore.html" class="hover:text-amber-400 transition">Flatbed Towing</a>
       <a href="./car-recovery-lahore.html" class="hover:text-amber-400 transition">Accident Recovery</a>
       <a href="./tow-truck-lahore.html" class="hover:text-amber-400 transition">Tow Truck Near Me</a>
@@ -654,7 +654,7 @@
       <div>
         <h4 class="text-white font-bold mb-3">Core Recovery Services</h4>
         <ul class="space-y-2 text-xs">
-          <li><a href="index.html" class="hover:text-amber-400">Home &amp; Live Fare Calculator</a></li>
+          <li><a href="/" class="hover:text-amber-400">Home &amp; Live Fare Calculator</a></li>
           <li><a href="./car-towing-lahore.html" class="hover:text-amber-400">Hydraulic Flatbed Car Towing</a></li>
           <li><a href="./car-recovery-lahore.html" class="hover:text-amber-400">Emergency Accident &amp; Ditch Recovery</a></li>
           <li><a href="./tow-truck-lahore.html" class="hover:text-amber-400">24/7 Wheel-Lift Tow Truck Near Me</a></li>
@@ -684,9 +684,6 @@
     </div>
     <div class="max-w-7xl mx-auto mt-8 pt-6 border-t border-slate-900 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-slate-500">
       <span>© 2026 Tow Brothers Lahore (towbrother.com). All Rights Reserved.</span>
-      <button onclick="openAdminLogin()" class="text-slate-400 hover:text-amber-400 flex items-center gap-1.5 bg-slate-900 px-3 py-1.5 rounded-lg border border-slate-800 transition">
-        <i class="fa-solid fa-lock text-amber-500"></i> Admin Rate Login
-      </button>
     </div>
   </footer>
 
@@ -698,89 +695,6 @@
     <a href="https://wa.me/923089176474?text=Hello%20Tow%20Brothers%2C%20I%20need%20urgent%20car%20recovery%20in%20Lahore." class="flex-1 bg-green-600 text-white font-extrabold py-3 rounded-lg text-center text-sm flex items-center justify-center gap-2">
       <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp Location
     </a>
-  </div>
-
-  <!-- ADMIN LOGIN & FARE EDITOR MODAL -->
-  <div id="adminModal" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
-    <div class="bg-slate-900 border-2 border-amber-500 text-white rounded-2xl max-w-lg w-full p-6 shadow-2xl max-h-[90vh] overflow-y-auto">
-      <div id="adminLoginBox">
-        <div class="flex justify-between items-center mb-4">
-          <h3 class="text-xl font-extrabold text-amber-400"><i class="fa-solid fa-user-shield mr-2"></i>Admin Fare Login</h3>
-          <button onclick="closeAdminModal()" class="text-slate-400 hover:text-white text-xl">&times;</button>
-        </div>
-        <p class="text-xs text-slate-400 mb-4">Enter admin credentials to edit Live Calculator &amp; Table fares:</p>
-        <div class="space-y-3">
-          <div>
-            <label class="block text-xs font-bold uppercase text-slate-300 mb-1">Admin Username</label>
-            <input id="adminUser" type="text" placeholder="admin" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-amber-400" />
-          </div>
-          <div>
-            <label class="block text-xs font-bold uppercase text-slate-300 mb-1">Admin Password</label>
-            <input id="adminPass" type="password" placeholder="••••••••••••" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-amber-400" />
-          </div>
-          <p id="loginError" class="text-red-400 text-xs font-bold hidden">Invalid Username or Password!</p>
-          <button onclick="verifyAdmin()" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold py-3 rounded-xl mt-2 transition">
-            Unlock Fare Settings
-          </button>
-        </div>
-      </div>
-
-      <div id="adminEditorBox" class="hidden">
-        <div class="flex justify-between items-center mb-4 border-b border-slate-800 pb-3">
-          <h3 class="text-lg font-extrabold text-amber-400"><i class="fa-solid fa-sliders mr-2"></i>Edit Towing Fares (PKR)</h3>
-          <button onclick="closeAdminModal()" class="text-slate-400 hover:text-white text-xl">&times;</button>
-        </div>
-        <div class="grid grid-cols-2 gap-3 text-xs">
-          <div>
-            <label class="block font-bold text-slate-300 mb-1">Wheel-Lift Base (Rs)</label>
-            <input id="inpWheelBase" type="number" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-white font-bold" />
-          </div>
-          <div>
-            <label class="block font-bold text-slate-300 mb-1">Flatbed Base (Rs)</label>
-            <input id="inpFlatbedBase" type="number" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-white font-bold" />
-          </div>
-          <div>
-            <label class="block font-bold text-slate-300 mb-1">Winch-Out Base (Rs)</label>
-            <input id="inpWinchBase" type="number" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-white font-bold" />
-          </div>
-          <div>
-            <label class="block font-bold text-slate-300 mb-1">Range Buffer (+Rs)</label>
-            <input id="inpRangeSpread" type="number" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-white font-bold" />
-          </div>
-          <div>
-            <label class="block font-bold text-slate-300 mb-1">Wheel-Lift Per KM (Rs)</label>
-            <input id="inpWheelKm" type="number" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-white font-bold" />
-          </div>
-          <div>
-            <label class="block font-bold text-slate-300 mb-1">Flatbed Per KM (Rs)</label>
-            <input id="inpFlatbedKm" type="number" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-white font-bold" />
-          </div>
-          <div>
-            <label class="block font-bold text-slate-300 mb-1">Sedan Extra (Rs)</label>
-            <input id="inpSedanExtra" type="number" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-white font-bold" />
-          </div>
-          <div>
-            <label class="block font-bold text-slate-300 mb-1">SUV / 4x4 Extra (Rs)</label>
-            <input id="inpSuvExtra" type="number" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-white font-bold" />
-          </div>
-          <div class="col-span-2">
-            <label class="block font-bold text-slate-300 mb-1">Luxury / Hybrid / EV Extra (Rs)</label>
-            <input id="inpLuxuryExtra" type="number" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-white font-bold" />
-          </div>
-        </div>
-        <div class="flex flex-col sm:flex-row gap-2 mt-5">
-          <button onclick="saveAdminRates()" class="flex-1 bg-green-600 hover:bg-green-500 text-white font-extrabold py-2.5 rounded-xl text-sm transition">
-            <i class="fa-solid fa-check mr-1"></i> Save &amp; Apply Rates
-          </button>
-          <button onclick="resetDefaultRates()" class="bg-slate-700 hover:bg-slate-600 text-slate-200 font-bold px-4 py-2.5 rounded-xl text-xs transition">
-            Reset Default
-          </button>
-        </div>
-        <p id="saveSuccessMsg" class="text-green-400 text-xs font-bold mt-3 hidden text-center">
-          ✓ Rates Updated! Calculator &amp; Price Table refreshed.
-        </p>
-      </div>
-    </div>
   </div>
 
   <script>
@@ -797,10 +711,6 @@
     };
 
     function getRates() {
-      const saved = localStorage.getItem('towBrotherRatesV2');
-      if (saved) {
-        try { return { ...DEFAULT_RATES, ...JSON.parse(saved) }; } catch (e) {}
-      }
       return { ...DEFAULT_RATES };
     }
 
@@ -848,67 +758,6 @@
       const fare = document.getElementById('fareOutput').innerText;
       const msg = `Hello Tow Brothers! I want to book a recovery truck in Lahore:\n• Vehicle: ${vehicleText}\n• Truck: ${truckText}\n• Distance: ~${km} KM\n• Website Estimate: ${fare}\nMy current location is:`;
       window.open(`https://wa.me/923089176474?text=${encodeURIComponent(msg)}`, '_blank');
-    }
-
-    function openAdminLogin() {
-      document.getElementById('adminModal').classList.remove('hidden');
-      document.getElementById('adminModal').classList.add('flex');
-      document.getElementById('loginError').classList.add('hidden');
-      document.getElementById('saveSuccessMsg').classList.add('hidden');
-    }
-
-    function closeAdminModal() {
-      document.getElementById('adminModal').classList.add('hidden');
-      document.getElementById('adminModal').classList.remove('flex');
-    }
-
-    function verifyAdmin() {
-      const u = document.getElementById('adminUser').value.trim();
-      const p = document.getElementById('adminPass').value.trim();
-      if (u === 'admin' && p === 'TowBrother@786') {
-        document.getElementById('adminLoginBox').classList.add('hidden');
-        document.getElementById('adminEditorBox').classList.remove('hidden');
-        populateAdminInputs();
-      } else {
-        document.getElementById('loginError').classList.remove('hidden');
-      }
-    }
-
-    function populateAdminInputs() {
-      const r = getRates();
-      document.getElementById('inpWheelBase').value = r.wheelBase;
-      document.getElementById('inpFlatbedBase').value = r.flatbedBase;
-      document.getElementById('inpWinchBase').value = r.winchBase;
-      document.getElementById('inpWheelKm').value = r.wheelKm;
-      document.getElementById('inpFlatbedKm').value = r.flatbedKm;
-      document.getElementById('inpSedanExtra').value = r.sedanExtra;
-      document.getElementById('inpSuvExtra').value = r.suvExtra;
-      document.getElementById('inpLuxuryExtra').value = r.luxuryExtra;
-      document.getElementById('inpRangeSpread').value = r.rangeSpread;
-    }
-
-    function saveAdminRates() {
-      const newRates = {
-        wheelBase: parseInt(document.getElementById('inpWheelBase').value) || 5000,
-        flatbedBase: parseInt(document.getElementById('inpFlatbedBase').value) || 6500,
-        winchBase: parseInt(document.getElementById('inpWinchBase').value) || 7500,
-        wheelKm: parseInt(document.getElementById('inpWheelKm').value) || 150,
-        flatbedKm: parseInt(document.getElementById('inpFlatbedKm').value) || 200,
-        sedanExtra: parseInt(document.getElementById('inpSedanExtra').value) || 500,
-        suvExtra: parseInt(document.getElementById('inpSuvExtra').value) || 1500,
-        luxuryExtra: parseInt(document.getElementById('inpLuxuryExtra').value) || 2500,
-        rangeSpread: parseInt(document.getElementById('inpRangeSpread').value) || 1000
-      };
-      localStorage.setItem('towBrotherRatesV2', JSON.stringify(newRates));
-      applyRatesToDOM();
-      document.getElementById('saveSuccessMsg').classList.remove('hidden');
-      setTimeout(() => document.getElementById('saveSuccessMsg').classList.add('hidden'), 3000);
-    }
-
-    function resetDefaultRates() {
-      localStorage.removeItem('towBrotherRatesV2');
-      populateAdminInputs();
-      applyRatesToDOM();
     }
 
     window.addEventListener('DOMContentLoaded', applyRatesToDOM);
