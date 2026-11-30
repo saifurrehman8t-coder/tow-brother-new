@@ -1,42 +1,235 @@
 {
-  "cleanUrls": false,
+  "cleanUrls": true,
   "trailingSlash": false,
-
   "redirects": [
     {
       "source": "/",
-      "has": [{ "type": "host", "value": "www.towbrother.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "www.towbrother.com"
+        }
+      ],
       "destination": "https://towbrother.com/",
       "permanent": true
     },
     {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "www.towbrother.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "www.towbrother.com"
+        }
+      ],
       "destination": "https://towbrother.com/$1",
       "permanent": true
     },
     {
-      "source": "/car-towing-lahore/",
-      "destination": "/car-towing-lahore.html",
+      "source": "/gallery",
+      "destination": "/about",
       "permanent": true
     },
     {
-      "source": "/car-recovery-lahore/",
-      "destination": "/car-recovery-lahore.html",
+      "source": "/car-shifting-lahore",
+      "destination": "/car-transport-lahore",
       "permanent": true
     },
     {
-      "source": "/tow-truck-lahore/",
-      "destination": "/tow-truck-lahore.html",
+      "source": "/car-lifter-lahore",
+      "destination": "/tow-truck-lahore",
       "permanent": true
     },
     {
-      "source": "/lahore-areas/",
-      "destination": "/lahore-areas.html",
+      "source": "/car-recovery-near-me",
+      "destination": "/tow-truck-lahore",
+      "permanent": true
+    },
+    {
+      "source": "/flatbed-towing-lahore",
+      "destination": "/car-towing-lahore",
+      "permanent": true
+    },
+    {
+      "source": "/vehicle-recovery-lahore",
+      "destination": "/car-recovery-lahore",
+      "permanent": true
+    },
+    {
+      "source": "/breakdown-recovery-lahore",
+      "destination": "/car-recovery-lahore",
+      "permanent": true
+    },
+    {
+      "source": "/24-hour-car-recovery-lahore",
+      "destination": "/car-recovery-lahore",
+      "permanent": true
+    },
+    {
+      "source": "/accident-car-recovery-lahore",
+      "destination": "/car-recovery-lahore",
+      "permanent": true
+    },
+    {
+      "source": "/car-crane-service-lahore",
+      "destination": "/car-recovery-lahore",
+      "permanent": true
+    },
+    {
+      "source": "/cheap-car-recovery-lahore",
+      "destination": "/blog/car-recovery-charges-lahore",
+      "permanent": true
+    },
+    {
+      "source": "/car-transport-lahore-to-islamabad",
+      "destination": "/car-transport-lahore#islamabad",
+      "permanent": true
+    },
+    {
+      "source": "/car-transport-lahore-to-peshawar",
+      "destination": "/car-transport-lahore#peshawar",
+      "permanent": true
+    },
+    {
+      "source": "/car-transport-lahore-to-multan",
+      "destination": "/car-transport-lahore#multan",
+      "permanent": true
+    },
+    {
+      "source": "/car-transport-lahore-to-karachi",
+      "destination": "/car-transport-lahore#karachi",
+      "permanent": true
+    },
+    {
+      "source": "/car-transport-lahore-to-faisalabad",
+      "destination": "/car-transport-lahore#faisalabad",
+      "permanent": true
+    },
+    {
+      "source": "/car-transport-lahore-to-sialkot",
+      "destination": "/car-transport-lahore#sialkot",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-dha-lahore",
+      "destination": "/lahore-areas#dha",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-cantt-lahore",
+      "destination": "/lahore-areas#dha",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-bedian-road-lahore",
+      "destination": "/lahore-areas#dha",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-eme-society-lahore",
+      "destination": "/lahore-areas#thokar",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-thokar-niaz-baig-lahore",
+      "destination": "/lahore-areas#thokar",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-hanjarwal-multan-road-lahore",
+      "destination": "/lahore-areas#hanjarwal",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-ring-road-lahore",
+      "destination": "/lahore-areas#ringroad",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-gulberg-lahore",
+      "destination": "/lahore-areas#gulberg",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-johar-town-lahore",
+      "destination": "/lahore-areas#gulberg",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-wapda-town-lahore",
+      "destination": "/lahore-areas#gulberg",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-bahria-town-lahore",
+      "destination": "/lahore-areas#gulberg",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-raiwind-lahore",
+      "destination": "/lahore-areas#raiwind",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-valencia-lake-city-lahore",
+      "destination": "/lahore-areas#raiwind",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-samanabad-lahore",
+      "destination": "/lahore-areas#samanabad",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-sabzazar-mustafa-town-lahore",
+      "destination": "/lahore-areas#sabzazar",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-allama-iqbal-town-lahore",
+      "destination": "/lahore-areas#iqbaltown",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-gulshan-e-ravi-lahore",
+      "destination": "/lahore-areas#gulshaneravi",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-township-lahore",
+      "destination": "/lahore-areas#township",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-model-town-lahore",
+      "destination": "/lahore-areas#modeltown",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-garden-town-faisal-town-lahore",
+      "destination": "/lahore-areas#gardentown",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-shadman-ichhra-lahore",
+      "destination": "/lahore-areas#shadman",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-mall-road-old-city-lahore",
+      "destination": "/lahore-areas#mallroad",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-canal-road-lahore",
+      "destination": "/lahore-areas#canalroad",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-harbanspura-shalimar-lahore",
+      "destination": "/lahore-areas#harbanspura",
       "permanent": true
     }
   ],
-
   "headers": [
     {
       "source": "/(.*)",
@@ -56,15 +249,6 @@
         {
           "key": "X-DNS-Prefetch-Control",
           "value": "on"
-        }
-      ]
-    },
-    {
-      "source": "/(.*)\\.(html)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=3600, must-revalidate"
         }
       ]
     },
