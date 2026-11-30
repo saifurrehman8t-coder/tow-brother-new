@@ -1,44 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-
-  <!-- ✅ FIXED: URLs now match actual .html files (not trailing slash) -->
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://towbrother.com/</loc>
     <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
   </url>
-
   <url>
-    <loc>https://towbrother.com/car-towing-lahore.html</loc>
+    <loc>https://towbrother.com/car-towing-lahore</loc>
     <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
   </url>
-
   <url>
-    <loc>https://towbrother.com/car-recovery-lahore.html</loc>
+    <loc>https://towbrother.com/car-recovery-lahore</loc>
     <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
   </url>
-
   <url>
-    <loc>https://towbrother.com/tow-truck-lahore.html</loc>
+    <loc>https://towbrother.com/tow-truck-lahore</loc>
     <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
   </url>
-
   <url>
-    <loc>https://towbrother.com/lahore-areas.html</loc>
+    <loc>https://towbrother.com/lahore-areas</loc>
     <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
-
+  <url>
+    <loc>https://towbrother.com/car-transport-lahore</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://towbrother.com/roadside-assistance-lahore</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://towbrother.com/motorway-recovery</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://towbrother.com/bike-recovery-lahore</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://towbrother.com/about</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://towbrother.com/contact</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://towbrother.com/blog</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://towbrother.com/blog/car-recovery-charges-lahore</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://towbrother.com/blog/flatbed-vs-wheel-lift-towing</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://towbrother.com/blog/car-breakdown-lahore-what-to-do</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
 </urlset>
