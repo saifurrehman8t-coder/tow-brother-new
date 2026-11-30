@@ -228,6 +228,91 @@
       "source": "/car-recovery-harbanspura-shalimar-lahore",
       "destination": "/lahore-areas#harbanspura",
       "permanent": true
+    },
+    {
+      "source": "/battery-jump-start-lahore",
+      "destination": "/roadside-assistance-lahore",
+      "permanent": true
+    },
+    {
+      "source": "/areas",
+      "destination": "/lahore-areas",
+      "permanent": true
+    },
+    {
+      "source": "/services",
+      "destination": "/#services",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-cavalry-ground-askari-lahore",
+      "destination": "/lahore-areas#dha",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-shahdara-gt-road-lahore",
+      "destination": "/lahore-areas#bahriamotorvway",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-lahore/car-recovery-lahore",
+      "destination": "/car-recovery-lahore",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-lahore/car-towing-lahore",
+      "destination": "/car-towing-lahore",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-lahore/tow-truck-lahore",
+      "destination": "/tow-truck-lahore",
+      "permanent": true
+    },
+    {
+      "source": "/car-recovery-lahore/lahore-areas",
+      "destination": "/lahore-areas",
+      "permanent": true
+    },
+    {
+      "source": "/car-towing-lahore/car-recovery-lahore",
+      "destination": "/car-recovery-lahore",
+      "permanent": true
+    },
+    {
+      "source": "/car-towing-lahore/car-towing-lahore",
+      "destination": "/car-towing-lahore",
+      "permanent": true
+    },
+    {
+      "source": "/car-towing-lahore/tow-truck-lahore",
+      "destination": "/tow-truck-lahore",
+      "permanent": true
+    },
+    {
+      "source": "/car-towing-lahore/lahore-areas",
+      "destination": "/lahore-areas",
+      "permanent": true
+    },
+    {
+      "source": "/tow-truck-lahore/car-recovery-lahore",
+      "destination": "/car-recovery-lahore",
+      "permanent": true
+    },
+    {
+      "source": "/tow-truck-lahore/car-towing-lahore",
+      "destination": "/car-towing-lahore",
+      "permanent": true
+    },
+    {
+      "source": "/tow-truck-lahore/tow-truck-lahore",
+      "destination": "/tow-truck-lahore",
+      "permanent": true
+    },
+    {
+      "source": "/tow-truck-lahore/lahore-areas",
+      "destination": "/lahore-areas",
+      "permanent": true
     }
   ],
   "headers": [
